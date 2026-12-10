@@ -55,4 +55,4 @@ WHERE jenis_wilayah = 'Desa' AND nama_kabkota = 'KAB. PACITAN';
 ## 📜 Sumber Hukum & Lisensi
 * **Regulasi:** Keputusan Menteri Dalam Negeri No. 100.1.1-6117 Tahun 2022, dapat diakses melalui portal [Dinas PMD Jatim](https://sibermatadesa.dpmd.jatimprov.go.id/uploads/regulasi/242-Kepmendagri%20100.1.1-6117%20Tahun%202022_Kode%20Desa%20Kel%20JATIM_9%20November%202022.pdf) dan [Open Data Jatim](https://opendata.jatimprov.go.id/dataset/jumlah-desakelurahan-yang-melakukan-entryupdate-profil-desakelurahan-menurut-kabupatenkota-di-jawa-timur).
 * **Catatan:** Simpan kolom kode sebagai `string`/`VARCHAR` agar angka nol di depan tidak hilang.
-* **Lisensi:** Dirilis menggunakan lisensi [CC BY 1.0](https://github.com/ahmadwafii11/open-data-public/blob/main/LICENSE).
+* **Lisensi:** Dirilis menggunakan lisensi [CC BY 4.0](https://github.com/ahmadwafii11/open-data-public/blob/main/LICENSE).
