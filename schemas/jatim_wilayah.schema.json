@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ahmadwafii11/open-data-public/main/schemas/jatim_wilayah.schema.json",
+  "title": "Wilayah administratif Provinsi Jawa Timur",
+  "description": "Hierarki kabupaten/kota > kecamatan > desa/kelurahan Provinsi Jawa Timur. Skema ini memeriksa bentuk dan format. Pemeriksaan lintas-field (prefix kode sesuai induk, kode ganda, nama kecamatan ganda, celah nomor urut) dilakukan oleh scripts/validate_wilayah.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kode_provinsi", "nama_provinsi", "kabupaten_kota"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Lokasi JSON Schema ini (opsional). Membuat editor seperti VS Code memberi validasi otomatis."
+    },
+    "kode_provinsi": {
+      "const": "35",
+      "description": "Kode provinsi Jawa Timur, disimpan sebagai string."
+    },
+    "nama_provinsi": {
+      "const": "JAWA TIMUR"
+    },
+    "kabupaten_kota": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/kabupaten_kota" }
+    }
+  },
+  "$defs": {
+    "nama": {
+      "type": "string",
+      "description": "Nama wilayah. Tanpa spasi di awal/akhir, tanpa spasi ganda, dan tanpa spasi di sekitar tanda hubung (tulis \"Oro-oro\", bukan \"Oro - oro\").",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9.'()/-]*( [A-Za-z0-9][A-Za-z0-9.'()/-]*)*$"
+    },
+    "kabupaten_kota": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kode_kabkota", "nama_kabkota", "kecamatan"],
+      "properties": {
+        "kode_kabkota": {
+          "type": "string",
+          "pattern": "^35\\.\\d{2}$",
+          "description": "Format PP.KK. Contoh: 35.01"
+        },
+        "nama_kabkota": {
+          "type": "string",
+          "pattern": "^(KABUPATEN|KOTA) [A-Z]+( [A-Z]+)*$",
+          "description": "Huruf besar, diawali KABUPATEN atau KOTA."
+        },
+        "kecamatan": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/kecamatan" }
+        }
+      }
+    },
+    "kecamatan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kode_kecamatan", "nama_kecamatan", "desa_kelurahan"],
+      "properties": {
+        "kode_kecamatan": {
+          "type": "string",
+          "pattern": "^35\\.\\d{2}\\.\\d{2}$",
+          "description": "Format PP.KK.CC. Contoh: 35.01.01"
+        },
+        "nama_kecamatan": { "$ref": "#/$defs/nama" },
+        "desa_kelurahan": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/desa_kelurahan" }
+        }
+      }
+    },
+    "desa_kelurahan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kode_wilayah", "jenis_wilayah", "nama_desakel"],
+      "properties": {
+        "kode_wilayah": {
+          "type": "string",
+          "pattern": "^35\\.\\d{2}\\.\\d{2}\\.[12]\\d{3}$",
+          "description": "Format PP.KK.CC.JNNN. J = 1 untuk Kelurahan, 2 untuk Desa. NNN = nomor urut dalam kecamatan (satu urutan untuk desa dan kelurahan)."
+        },
+        "jenis_wilayah": {
+          "enum": ["Desa", "Kelurahan"]
+        },
+        "nama_desakel": { "$ref": "#/$defs/nama" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "jenis_wilayah": { "const": "Kelurahan" } }, "required": ["jenis_wilayah"] },
+          "then": { "properties": { "kode_wilayah": { "pattern": "^\\d{2}\\.\\d{2}\\.\\d{2}\\.1\\d{3}$" } } }
+        },
+        {
+          "if": { "properties": { "jenis_wilayah": { "const": "Desa" } }, "required": ["jenis_wilayah"] },
+          "then": { "properties": { "kode_wilayah": { "pattern": "^\\d{2}\\.\\d{2}\\.\\d{2}\\.2\\d{3}$" } } }
+        }
+      ]
+    }
+  }
+}
