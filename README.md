@@ -25,6 +25,7 @@ Kumpulan dataset terbuka (open data) yang dikelola secara publik. Saat ini isiny
 | Dataset | File | Isi | Skema |
 |---|---|---|---|
 | IDX Stocks | [`data/finance/idx_stocks.json`](data/finance/idx_stocks.json) | Metadata saham yang tercatat di Bursa Efek Indonesia (BEI/IDX) | [`schemas/idx_stocks.schema.json`](schemas/idx_stocks.schema.json) |
+| IDX Catalog Tags | [`data/finance/idx_catalog_tags.json`](data/finance/idx_catalog_tags.json) | Klasifikasi label `catalog`: mana yang indeks, sektor, papan, sub-sektor, atau fitur perdagangan | [`schemas/idx_catalog_tags.schema.json`](schemas/idx_catalog_tags.schema.json) |
 | Wilayah Jawa Timur (Kemendagri 2022) | [`data/kode_desa_kelurahan_kemendagri_2022/jatim_wilayah.json`](data/kode_desa_kelurahan_kemendagri_2022/jatim_wilayah.json) | Hierarki kabupaten/kota → kecamatan → desa/kelurahan Provinsi Jawa Timur, merujuk Keputusan Menteri Dalam Negeri No. 100.1.1-6117 Tahun 2022 | [`schemas/jatim_wilayah.schema.json`](schemas/jatim_wilayah.schema.json) |
 
 Untuk `idx_stocks.json`, jumlah record ada di field `total` di dalam file. Berkas `jatim_wilayah.json` tidak memakai field tersebut; hitung jumlahnya dengan [contoh jq](#cara-memakai).
@@ -37,13 +38,17 @@ open-data-public/
 ├── LICENSE
 ├── data/
 │   ├── finance/
-│   │   └── idx_stocks.json                    # dataset saham IDX
+│   │   ├── idx_stocks.json                    # dataset saham IDX
+│   │   └── idx_catalog_tags.json              # klasifikasi label catalog
 │   └── kode_desa_kelurahan_kemendagri_2022/
 │       └── jatim_wilayah.json                 # dataset wilayah Jawa Timur
 ├── schemas/
-│   ├── idx_stocks.schema.json                 # JSON Schema (draft 2020-12)
-│   └── jatim_wilayah.schema.json              # JSON Schema (draft 2020-12)
+│   ├── idx_stocks.schema.json                 # JSON Schema for data/finance/idx_stocks.json
+│   ├── idx_catalog_tags.schema.json           # JSON Schema for data/finance/idx_catalog_tags.json
+│   └── jatim_wilayah.schema.json              # JSON Schema for kode_desa_kelurahan_kemendagri_2022/jatim_wilayah.json
 └── scripts/
+    ├── check_catalog.py                       # periksa label catalog yang belum diklasifikasikan
+    ├── migrate_idx_stocks_v2_to_v3.py         # konversi file versi 2 ke versi 3
     └── validate_wilayah.py                    # pemeriksaan lintas-field untuk data wilayah
 ```
 
@@ -56,7 +61,7 @@ open-data-public/
 ```json
 {
   "$schema": "../../schemas/idx_stocks.schema.json",
-  "schema_version": 2,
+  "schema_version": 3,
   "total": 5,
   "stocks": [ ... ]
 }
@@ -65,7 +70,7 @@ open-data-public/
 | Field | Tipe | Keterangan |
 |---|---|---|
 | `$schema` | string | Lokasi JSON Schema. Membuat editor seperti VS Code memberi validasi dan autocomplete otomatis. |
-| `schema_version` | integer | Versi format data. Naik hanya jika ada perubahan yang tidak kompatibel. Saat ini harus bernilai `2`. |
+| `schema_version` | integer | Versi format data. Naik hanya jika ada perubahan yang tidak kompatibel. Saat ini harus bernilai `3`. |
 | `total` | integer | Jumlah record di `stocks` (pemeriksaan integritas). Skema hanya memastikan nilainya bilangan bulat ≥ 0; kecocokannya dengan jumlah record diperiksa [terpisah](#validasi). |
 | `stocks` | array | Daftar saham. |
 
@@ -91,16 +96,13 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 | `address` | object | | `street`, `city`, `province`, `postal_code`, `country` (ISO 3166-1 alpha-2, dua huruf besar). Semua sub-field opsional. | |
 | `emails` | string[] | | Alamat email kontak perusahaan, misalnya hubungan investor. Format dasar `nama@domain.tld`, tanpa duplikat. | `["investor_relations@bca.co.id"]` |
 | `website` | string | | URL situs resmi, harus diawali `http://` atau `https://`. | `https://www.bca.co.id` |
-| `indices` | string[] | | Kode indeks yang memuat saham ini (huruf besar/angka, tanpa duplikat). **Snapshot** pada `updated_at`, lihat catatan di bawah. | `["LQ45", "IDX30"]` |
-| `catalog` | string[] | | Label katalog dari sumber, **apa adanya**. Isinya campuran: sub-sektor, papan, indeks, fitur perdagangan, dan label ESG. Tanpa duplikat. | `["Bank", "Day Trade", "LQ45"]` |
+| `catalog` | string[] | | Label katalog dari sumber, **apa adanya** (disalin dari IDX). Isinya campuran: sub-sektor, papan, indeks, fitur perdagangan, dan label ESG. Tanpa duplikat. Ini **satu-satunya sumber keanggotaan indeks**; jenis tiap label didefinisikan di [`idx_catalog_tags.json`](#label-katalog-idx_catalog_tagsjson). | `["Bank", "LQ45", "IHSG"]` |
 | `status` | string | ✅ | `active`, `suspended`, atau `delisted`. | `active` |
 | `verified_at` | date | | Tanggal terakhir record dicocokkan dengan sumber resmi. **Ada = terverifikasi; tidak ada = belum diverifikasi.** | `2026-12-13` |
 | `sources` | object[] | | Sumber data: `url` (wajib, `http`/`https`), `name`, `retrieved_at`. Sangat disarankan jika `verified_at` diisi. | |
 | `updated_at` | date | ✅ | Tanggal terakhir record ini diubah. | `2026-12-13` |
 
-**Catatan tentang `indices`.** Keanggotaan indeks seperti LQ45, IDX30, dan IDX80 ditinjau secara berkala, sehingga daftar ini bisa kedaluwarsa. Anggap nilainya sebagai keadaan pada tanggal `updated_at`, bukan data historis.
-
-**Catatan tentang `catalog`.** Isi `catalog` disalin dari sumber tanpa dipilah, sehingga satu label bisa mengulang field lain (misalnya `Bank` pada `sub_sector` atau `Papan Utama` pada `listing_board`) dan label indeks di dalamnya juga merupakan snapshot. Untuk keanggotaan indeks yang terstruktur, gunakan `indices`. Untuk pencarian atau penyaringan yang andal, pakai field terstruktur, bukan `catalog`.
+**Catatan tentang keanggotaan indeks.** Indeks seperti LQ45, IDX30, dan IDX80 ditinjau secara berkala, sehingga isi `catalog` bisa kedaluwarsa. Anggap nilainya sebagai keadaan pada tanggal `updated_at`, bukan data historis.
 
 ### Konvensi
 
@@ -110,14 +112,30 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 - Record diurutkan berdasarkan `code`.
 - `code` bersifat unik di seluruh berkas.
 
-### Riwayat versi skema
+### Label katalog (`idx_catalog_tags.json`)
 
-| Versi | Perubahan |
+`catalog` menyimpan label apa adanya dari sumber, termasuk yang bukan indeks (mis. "Day Trade"). Untuk mengetahui jenis tiap label, ada satu file referensi yang mencatatnya **sekali saja**, tidak per saham:
+
+```json
+{ "tag": "LQ45", "kind": "index" }
+{ "tag": "IDXQ30", "kind": "index", "name": "IDX Quality30" }
+{ "tag": "Day Trade", "kind": "feature" }
+```
+
+| `kind` | Arti |
 |---|---|
-| 2 (saat ini) | Menghapus field `verified`; status verifikasi kini ditentukan oleh ada-tidaknya `verified_at`. Menambah field `emails` dan `catalog`. |
-| 1 | Versi awal. |
+| `index` | Indeks pasar. **Hanya jenis ini yang dianggap keanggotaan indeks.** |
+| `sector` | Kode sektor (misalnya `IDXFINANCE`, `IDXENERGY`), sudah tercermin di field `sector`. |
+| `board` | Papan pencatatan, sudah tercermin di `listing_board`. |
+| `sub_sector` | Sub-sektor, sudah tercermin di `sub_sector`. |
+| `feature` | Fitur perdagangan. |
+| `other` | Tag lainnya |
 
-Berkas versi 1 tidak lolos skema versi 2. Cara migrasi: hapus `verified`, pertahankan `verified_at` hanya pada record yang sebelumnya `verified: true`, lalu ubah `schema_version` menjadi `2`.
+Aturan:
+
+- Pencocokan label **tidak membedakan huruf besar/kecil** ("Investor33" = "INVESTOR33"). Kode indeks yang dihasilkan selalu huruf besar.
+- Label di `catalog` yang belum ada di file referensi tetap tersimpan, tetapi tidak dianggap indeks. Jalankan `python3 scripts/check_catalog.py` untuk melihat label mana yang belum diklasifikasikan.
+- Klasifikasi dan nama tampilan dalam file ini **masih draf** dan perlu dicocokkan dengan sumber resmi IDX.
 
 ### Kode sektor
 
@@ -163,12 +181,24 @@ Daftar `catalog` pada contoh ini dipersingkat; data aslinya lebih panjang.
   },
   "emails": ["investor_relations@bca.co.id"],
   "website": "https://www.bca.co.id",
-  "catalog": ["Bank", "Day Trade", "Papan Utama", "IDXFINANCE", "IDX30", "LQ45", "IHSG"],
+  "catalog": ["Bank", "Papan Utama", "IDXFINANCE", "LQ45", "IDX30", "IDX80", "IHSG"],
   "status": "active",
   "verified_at": "2026-12-13",
   "updated_at": "2026-12-13"
 }
 ```
+
+### Riwayat versi format
+
+| Versi | Perubahan |
+|---|---|
+| 3 | Field `indices` dihapus: keanggotaan indeks kini hanya ditulis di `catalog` dan diklasifikasikan lewat `idx_catalog_tags.json`. Kode `COMPOSITE` menjadi `IHSG` (ejaan IDX). |
+| 2 | Field `verified` (boolean) dihapus dan digantikan `verified_at` (tanggal). `email` (string) menjadi `emails` (array). Ditambahkan `catalog`. |
+| 1 | Versi awal. |
+
+Memakai versi 2? Jalankan `python3 scripts/migrate_idx_stocks_v2_to_v3.py data/finance/idx_stocks.json` (cadangan dibuat otomatis; tambahkan `--dry-run` untuk hanya melihat laporan).
+
+Memakai versi 1? Ganti `"verified": true` menjadi `"verified_at": "<tanggal verifikasi>"`, hapus `"verified": false`, ubah `email` menjadi array `emails`, lalu naikkan `schema_version` ke 2 dan lanjutkan ke versi 3 seperti di atas.
 
 ## Format data: `jatim_wilayah.json`
 
@@ -304,11 +334,17 @@ pip install check-jsonschema
 check-jsonschema --schemafile schemas/idx_stocks.schema.json \
   data/finance/idx_stocks.json
 
+check-jsonschema --schemafile schemas/idx_catalog_tags.schema.json \
+  data/finance/idx_catalog_tags.json
+
 check-jsonschema --schemafile schemas/jatim_wilayah.schema.json \
   data/kode_desa_kelurahan_kemendagri_2022/jatim_wilayah.json
+
+python3 scripts/validate_wilayah.py --gaps   # prefix kode, kode ganda, nama ganda, celah nomor urut
+python3 scripts/check_catalog.py             # label catalog yang belum diklasifikasikan
 ```
 
-Skema `idx_stocks` menolak, antara lain: field yang tidak dikenal (termasuk `verified` dari versi 1) atau salah ketik nama field, `schema_version` selain `2`, kode saham huruf kecil, format tanggal selain `YYYY-MM-DD`, ISIN atau email dengan format salah, URL yang tidak diawali `http(s)://`, nilai ganda di `aliases`, `emails`, `indices`, atau `catalog`, dan `status: delisted` tanpa `delisting_date`.
+Skema `idx_stocks` menolak, antara lain: field yang tidak dikenal atau salah ketik nama field (termasuk field versi lama: `verified`, `email`, `indices`), `schema_version` selain `3`, kode saham huruf kecil, format tanggal selain `YYYY-MM-DD`, ISIN atau alamat email dengan format salah, URL yang tidak diawali `http(s)://`, nilai ganda di `aliases`, `emails`, atau `catalog`, dan `status: delisted` tanpa `delisting_date`.
 
 Skema **tidak** bisa memeriksa hal yang melibatkan banyak record. Periksa dengan `jq` (masing-masing harus mencetak `true`):
 
@@ -321,14 +357,11 @@ jq '[.stocks[].code] | length == (unique | length)' "$F"  # kode saham unik
 
 Skema `jatim_wilayah` menolak, antara lain: salah ketik nama field, kode yang bukan string atau formatnya salah, `jenis_wilayah` selain `Desa`/`Kelurahan`, `jenis_wilayah` yang tidak cocok dengan digit `J` pada kode, nama kosong, serta nama dengan spasi ganda atau spasi di sekitar tanda hubung.
 
-JSON Schema tidak bisa membandingkan satu field dengan field lain di tingkat berbeda. Untuk data wilayah, jalankan juga skrip berikut (hanya butuh Python 3):
+JSON Schema tidak bisa membandingkan satu field dengan field lain di tingkat berbeda, jadi data wilayah juga perlu diperiksa dengan `scripts/validate_wilayah.py` (hanya butuh Python 3; perintahnya ada di blok di atas). Tanpa argumen, skrip memeriksa berkas data wilayah bawaan. Opsi `--gaps` menambah pemeriksaan celah nomor urut, dan path berkas lain bisa diberikan sebagai argumen pertama.
 
-```bash
-python scripts/validate_wilayah.py            # memeriksa berkas data wilayah bawaan
-python scripts/validate_wilayah.py --gaps     # tambah pemeriksaan celah nomor urut
-```
+Skrip ini memeriksa: sintaks JSON, prefix kode harus sama dengan kode induknya, kode ganda, nama kecamatan ganda dalam satu kabupaten, nama desa/kelurahan ganda dalam satu kecamatan, dan anomali penulisan nama. Kode keluar `1` jika ada `ERROR`. `WARN` (termasuk celah nomor urut) tidak menggagalkan validasi, tetapi perlu dicek manual.
 
-Skrip ini memeriksa: sintaks JSON, prefix kode harus sama dengan kode induknya, kode ganda, nama kecamatan ganda dalam satu kabupaten, nama desa/kelurahan ganda dalam satu kecamatan, dan anomali penulisan nama. Kode keluar `1` jika ada `ERROR`; `WARN` (termasuk celah nomor urut) perlu dicek manual.
+Skema dan skrip saling melengkapi: skema menangkap kesalahan bentuk dan format (misalnya kode bukan string atau `jenis_wilayah` tidak sah), sedangkan skrip menangkap ketidakkonsistenan antar-record (misalnya desa yang berkode kecamatan lain atau kecamatan yang tercatat dua kali). Jalankan keduanya.
 
 ## Kualitas data
 
@@ -352,18 +385,19 @@ Kontribusi sangat diterima, baik berupa penambahan data baru maupun koreksi.
 1. Fork repositori ini dan buat branch baru.
 2. Ubah atau tambahkan record di `data/finance/idx_stocks.json`, urut berdasarkan `code`.
 3. Perbarui `total` jika jumlah record berubah, dan `updated_at` pada record yang diubah.
-4. Jalankan [validasi](#validasi) sampai lolos, termasuk tiga pemeriksaan `jq` (total, urutan, kode unik).
-5. Buka Pull Request dan sertakan tautan sumber untuk setiap perubahan.
+4. Salin `catalog` dari sumber **apa adanya**. Jika `check_catalog.py` melaporkan label baru, tambahkan ke `idx_catalog_tags.json` dengan `kind` yang tepat (ragu? pakai `other`).
+5. Jalankan [validasi](#validasi) sampai lolos, termasuk tiga pemeriksaan `jq` (total, urutan, kode unik).
+6. Buka Pull Request dan sertakan tautan sumber untuk setiap perubahan.
 
 **Wilayah Jawa Timur**
 
 1. Fork repositori ini dan buat branch baru.
 2. Ubah atau tambahkan data di `data/kode_desa_kelurahan_kemendagri_2022/jatim_wilayah.json`. Pertahankan urutan kabupaten/kota dan kecamatan berdasarkan kode, serta indentasi 2 spasi.
-3. Jalankan validasi skema **dan** `python scripts/validate_wilayah.py --gaps` sampai tidak ada `ERROR`.
+3. Jalankan validasi skema **dan** `python3 scripts/validate_wilayah.py --gaps` sampai tidak ada `ERROR`.
 4. Jika menambah kabupaten/kota, perbarui bagian "Cakupan saat ini".
 5. Buka Pull Request dan sertakan rujukan dokumen sumber (nomor lampiran atau halaman) untuk setiap perubahan.
 
-Aturan penting untuk saham: isi `verified_at` **hanya** jika kamu sudah mencocokkan record dengan sumber resmi, dan cantumkan `sources`-nya. Jika belum, hilangkan `verified_at`. Untuk data wilayah, jangan menebak kode atau nama; jika ragu, tandai di issue.
+Aturan penting untuk saham: isi `verified_at` **hanya** jika kamu sudah mencocokkan record dengan sumber resmi pada tanggal itu, dan cantumkan `sources`-nya. Jika belum, hilangkan `verified_at`. Untuk data wilayah, jangan menebak kode atau nama; jika ragu, tandai di issue.
 
 ## Lisensi
 
