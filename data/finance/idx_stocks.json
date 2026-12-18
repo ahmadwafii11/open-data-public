@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/idx_stocks.schema.json",
-  "schema_version": 3,
+  "schema_version": 4,
   "total": 5,
   "stocks": [
     {
@@ -20,6 +20,8 @@
         "name": "Keuangan"
       },
       "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
       "listing_board": "Papan Utama",
       "listing_date": "2000-05-31",
       "address": {
@@ -61,6 +63,10 @@
         "LQ45",
         "IHSG"
       ],
+      "underwriter": [
+        "PT. Danareksa Sekuritas",
+        "PT. Bahana Securities"
+      ],
       "status": "active",
       "verified_at": "2026-12-13",
       "updated_at": "2026-12-13"
@@ -82,6 +88,8 @@
         "name": "Keuangan"
       },
       "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
       "listing_board": "Papan Utama",
       "listing_date": "2003-11-10",
       "address": {
@@ -126,6 +134,9 @@
         "LQ45",
         "IHSG"
       ],
+      "underwriter": [
+        "PT. Bahana Securities"
+      ],
       "status": "active",
       "verified_at": "2026-12-13",
       "updated_at": "2026-12-13"
@@ -147,6 +158,8 @@
         "name": "Keuangan"
       },
       "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
       "listing_board": "Papan Utama",
       "listing_date": "2003-07-14",
       "address": {
@@ -191,6 +204,10 @@
         "LQ45",
         "IHSG"
       ],
+      "underwriter": [
+        "PT. Danareksa Sekuritas",
+        "PT. ABN AMRO Asia Securities Indonesia"
+      ],
       "status": "active",
       "verified_at": "2026-12-13",
       "updated_at": "2026-12-13"
@@ -212,6 +229,8 @@
         "name": "Keuangan"
       },
       "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
       "listing_board": "Papan Utama",
       "listing_date": "1996-09-25",
       "address": {
@@ -257,9 +276,391 @@
         "LQ45",
         "IHSG"
       ],
+      "underwriter": [
+        "PT. Bahana Securities",
+        "PT. BNI Securities",
+        "PT. Danareksa Sekuritas",
+        "PT. Pentasena Arthasentosa"
+      ],
       "status": "active",
       "verified_at": "2026-12-13",
       "updated_at": "2026-12-13"
+    },
+    {
+      "code": "BRIS",
+      "name": "PT Bank Syariah Indonesia Tbk",
+      "short_name": "Bank Syariah Indonesia",
+      "aliases": [
+        "BSI"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "BRIS.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Utama",
+      "listing_date": "2018-05-09",
+      "address": {
+        "street": "Gedung The Tower, Jalan Gatot Subroto No. 27, Kel. Karet Semanggi, Kec. Setiabudi",
+        "city": "Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "postal_code": "12930",
+        "country": "ID"
+      },
+      "emails": [
+        "corporate.secretary@bsi.co.id"
+      ],
+      "website": "https://www.bsi.co.id",
+      "catalog": [
+        "Bank",
+        "Syariah",
+        "Day Trade",
+        "Papan Utama",
+        "DES",
+        "TRADINGLIMIT",
+        "ECONOMIC30",
+        "PRIMBANK10",
+        "I-GRADE",
+        "IDXFINANCE",
+        "IDXBUMN20",
+        "INFOBANK15",
+        "KOMPAS100",
+        "HSC"
+      ],
+      "underwriter": [
+        "PT. Bahana Sekurtias (Affiliated)",
+        "PT. CLSA Sekuritas Indonesia",
+        "PT. Danareksa Sekuritas (Affiliated",
+        "PT. Indo Primer Sekuritas"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-16",
+      "updated_at": "2026-12-16"
+    },
+    {
+      "code": "SUPA",
+      "name": "PT Super Bank Indonesia Tbk",
+      "short_name": "Super Bank Indonesia",
+      "aliases": [
+        "SUPA"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "SUPA.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Pengembangan",
+      "listing_date": "2025-12-17",
+      "address": {
+        "street": "Revenue Tower, Lantai 28-29 SCBD, Lot 13 District 8 Jl. Jenderal Sudirman Kav. 52-53",
+        "city": "Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "postal_code": "12190",
+        "country": "ID"
+      },
+      "emails": [
+        "corsec@superbank.id"
+      ],
+      "website": "https://www.superbank.id",
+      "catalog": [
+        "Bank",
+        "Papan Pengembangan",
+        "IDXSMC-COM",
+        "IDXFINANCE",
+        "HSC"
+      ],
+      "underwriter": [
+        "Mandiri Sekuritas",
+        "CLSA Sekuritas Indonesia",
+        "Trimegah Sekuritas Indonesia Tbk.",
+        "Sucor Sekuritas",
+        "Bahana Sekuritas",
+        "Korea Investment and Sekuritas Indonesia"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "code": "COIN",
+      "name": "PT Indokripto Koin Semesta Tbk",
+      "short_name": "Indokripto Koin Semesta",
+      "aliases": [
+        "COIN"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "COIN.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Perusahaan Holding & Investasi",
+      "industry": "Perusahaan Holding & Investasi",
+      "sub_industry": "Holding Keuangan",
+      "listing_board": "Papan Pengembangan",
+      "listing_date": "2025-07-09",
+      "address": {
+        "street": "CFX Tower Lantai 8, Jalan Jenderal Gatot Subroto Kav. 35-36, Kuningan Timur, Setiabudi",
+        "city": "Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "postal_code": "12950",
+        "country": "ID"
+      },
+      "emails": [
+        "corporate.secretary@indokriptosemesta.co.id"
+      ],
+      "website": "https://www.indokriptokoinsemesta.co.id",
+      "catalog": [
+        "Holding Keuangan",
+        "Day Trade",
+        "Papan Pengembangan",
+        "IDXSMC-COM",
+        "IDXFINANCE",
+        "KOMPAS100",
+        "DBX",
+        "IHSG"
+      ],
+      "underwriter": [
+        "Ciptadana Sekuritas Asia"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "code": "BBTN",
+      "name": "PT Bank Tabungan Negara (Persero) Tbk",
+      "short_name": "Bank Tabungan Negara",
+      "aliases": [
+        "BTN"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "BBTN.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Utama",
+      "listing_date": "2009-12-17",
+      "address": {
+        "street": "Gedung Menara BTN, Jl. Gajah Mada No. 1",
+        "city": "Jakarta",
+        "province": "DKI Jakarta",
+        "postal_code": "10130",
+        "country": "ID"
+      },
+      "emails": [
+        "achmad.chaerul@btn.co.id"
+      ],
+      "website": "https://www.btn.co.id",
+      "catalog": [
+        "Bank",
+        "Day Trade",
+        "Papan Utama",
+        "TRADINGLIMIT",
+        "ECONOMIC30",
+        "PRIMBANK10",
+        "IDXLQ45LCL",
+        "I-GRADE",
+        "IDXSMC-COM",
+        "IDXSMC-LIQ",
+        "ESGQKEHATI",
+        "ESGSKEHATI",
+        "IDXFINANCE",
+        "Investor33",
+        "INFOBANK15",
+        "SRI-KEHATI",
+        "KOMPAS100",
+        "MBX",
+        "LQ45",
+        "IHSG"
+      ],
+      "underwriter": [
+        "Mandiri Sekuritas",
+        "PT. CIMB Securities Indonesia"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "code": "PADI",
+      "name": "PT Minna Padi Investama Sekuritas Tbk",
+      "short_name": "Minna Padi Investama Sekuritas",
+      "aliases": [
+        "PADI"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "PADI.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Jasa Investasi",
+      "industry": "Jasa Investasi",
+      "sub_industry": "Bank Investasi & Sekuritas",
+      "listing_board": "Papan Pengembangan",
+      "listing_date": "2012-01-09",
+      "address": {
+        "street": "Gedung Equity Tower Lt. 11 SCBD Lot 9 Jl. Jendral Sudirman Kav. 52-53",
+        "city": "Jakarta",
+        "province": "DKI Jakarta",
+        "postal_code": "12190",
+        "country": "ID"
+      },
+      "emails": [
+        "djoko@minnapadi.com"
+      ],
+      "website": "https://www.minnapadi.com",
+      "catalog": [
+        "Bank Investasi & Sekuritas",
+        "Papan Pengembangan",
+        "IDXFINANCE",
+        "DBX",
+        "IHSG"
+      ],
+      "underwriter": [
+        "PT. Ciptadana Securities",
+        "PT. Dinamika Usaha Jaya",
+        "PT. Panca Global Securities Tbk"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "code": "ARTO",
+      "name": "PT Bank Jago Tbk",
+      "short_name": "Bank Jago",
+      "aliases": [
+        "JAGO"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "ARTO.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Utama",
+      "listing_date": "2016-01-12",
+      "address": {
+        "street": "Menara SMBC Lt. 43,45&46 Jl. Dr. Ide Anak Agung Gede Agung Kav. 5.5-5.6",
+        "city": "Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "postal_code": " ",
+        "country": "ID"
+      },
+      "emails": [
+        "corporate.secretary@jago.com"
+      ],
+      "website": "https://www.jago.com",
+      "catalog": [
+        "Bank",
+        "Day Trade",
+        "Papan Utama",
+        "TRADINGLIMIT",
+        "IDXSMC-COM",
+        "IDXSMC-LIQ",
+        "ESGQKEHATI",
+        "IDXFINANCE",
+        "IDX80",
+        "INFOBANK15",
+        "KOMPAS100",
+        "MBX",
+        "IHSG"
+      ],
+      "underwriter": [
+        "PT Binaartha Parama",
+        "PT Erdhika Elit Sekuritas"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "code": "BBYB",
+      "name": "PT Bank Neo Commerce Tbk",
+      "short_name": "Bank Neo Commerce",
+      "aliases": [
+        "NEO"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "BBYB.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Pengembangan",
+      "listing_date": "2015-01-13",
+      "address": {
+        "street": "Treasury Tower Lantai 60 Kawasan District 8, Lot 28, SCBD, Jalan Jendral Sudirman Kav. 52-53",
+        "city": "Jakarta",
+        "province": "DKI Jakarta",
+        "postal_code": "12190",
+        "country": "ID"
+      },
+      "emails": [
+        "corsec@bankneo.com"
+      ],
+      "website": "https://www.bankneocommerce.com",
+      "catalog": [
+        "Bank",
+        "Day Trade",
+        "Papan Pengembangan",
+        "TRADINGLIMIT",
+        "ECONOMIC30",
+        "IDXSMC-COM",
+        "IDXSMC-LIQ",
+        "IDXFINANCE",
+        "INFOBANK15",
+        "KOMPAS100",
+        "DBX",
+        "IHSG"
+      ],
+      "underwriter": [
+        "PT Semesta Indovest"
+      ],
+      "status": "active",
+      "verified_at": "2026-12-17",
+      "updated_at": "2026-12-17"
     },
     {
       "code": "ITMG",
@@ -278,6 +679,8 @@
         "name": "Energi"
       },
       "sub_sector": "Minyak, Gas, dan Batubara",
+      "industry": "Batu Bara",
+      "sub_industry": "Batu Bara",
       "listing_board": "Utama",
       "listing_date": "2007-12-18",
       "address": {
