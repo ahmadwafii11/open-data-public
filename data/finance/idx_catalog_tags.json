@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/idx_catalog_tags.schema.json",
-  "schema_version": 2,
+  "schema_version": 3,
   "tags": [
     {
         "tag": "IHSG",
@@ -256,6 +256,18 @@
         "name": "Indeks Sektor Energy"
     },
     {
+      "tag": "Minyak, Gas, dan Batubara",
+      "kind": "sub_sector"
+    },
+    {
+      "tag": "Batu Bara",
+      "kind": "industry"
+    },
+    {
+      "tag": "Batu Bara",
+      "kind": "sub_industry"
+    },
+    {
         "tag": "IDXBASIC",
         "kind": "sector",
         "name": "Indeks Sektor Barang Baku"
@@ -286,6 +298,42 @@
         "name": "Indeks Sektor Keuangan"
     },
     {
+        "tag": "Bank",
+        "kind": "sub_sector"
+    },
+    {
+        "tag": "Bank",
+        "kind": "industry"
+    },
+    {
+        "tag": "Bank",
+        "kind": "sub_industry"
+    },
+    {
+        "tag": "Perusahaan Holding & Investasi",
+        "kind": "sub_sector"
+    },
+    {
+        "tag": "Perusahaan Holding & Investasi",
+        "kind": "industry"
+    },
+    {
+        "tag": "Holding Keuangan",
+        "kind": "sub_industry"
+    },
+    {
+        "tag": "Jasa Investasi",
+        "kind": "sub_sector"
+    },
+    {
+        "tag": "Jasa Investasi",
+        "kind": "industry"
+    },
+    {
+        "tag": "Bank Investasi & Sekuritas",
+        "kind": "sub_industry"
+    },
+    {
         "tag": "IDXPROPERT",
         "kind": "sector",
         "name": "Indeks Sektor Properti & Real Estat"
@@ -306,14 +354,6 @@
         "name": "Indeks Sektor Transportasi & Logistik"
     },
     {
-        "tag": "Bank",
-        "kind": "sub_sector"
-    },
-    {
-      "tag": "Batu Bara",
-      "kind": "sub_sector"
-    },
-    {
         "tag": "Day Trade",
         "kind": "feature"
     },
@@ -322,9 +362,19 @@
         "kind": "feature",
         "name": "Daftar Efek Syariah"
     },
-     {
+    {
       "tag": "Syariah",
       "kind": "feature"
+    },
+    {
+        "tag": "HSC",
+        "kind": "feature",
+        "name": "High Shareholding Concentration"
+    },
+    {
+        "tag": "DBX",
+        "kind": "feature",
+        "name": "Papan Pengembangan"
     },
     {
         "tag": "TRADINGLIMIT",
