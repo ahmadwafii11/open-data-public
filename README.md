@@ -49,6 +49,7 @@ open-data-public/
 └── scripts/
     ├── check_catalog.py                       # periksa label catalog yang belum diklasifikasikan
     ├── migrate_idx_stocks_v2_to_v3.py         # konversi file versi 2 ke versi 3
+    ├── migrate_idx_stocks_v3_to_v4.py         # konversi file versi 3 ke versi 4
     └── validate_wilayah.py                    # pemeriksaan lintas-field untuk data wilayah
 ```
 
@@ -193,6 +194,8 @@ Daftar `catalog` pada contoh ini dipersingkat; data aslinya lebih panjang.
   "provider_symbols": { "yahoo": "BBCA.JK" },
   "sector": { "code": "IDXFINANCE", "name": "Keuangan" },
   "sub_sector": "Bank",
+  "industry": "Bank",
+  "sub_industry": "Bank",
   "listing_board": "Papan Utama",
   "listing_date": "2000-05-31",
   "address": {
@@ -205,9 +208,10 @@ Daftar `catalog` pada contoh ini dipersingkat; data aslinya lebih panjang.
   "emails": ["investor_relations@bca.co.id"],
   "website": "https://www.bca.co.id",
   "catalog": ["Bank", "Papan Utama", "IDXFINANCE", "LQ45", "IDX30", "IDX80", "IHSG"],
+  "underwriter": ["PT. Danareksa Sekuritas","PT. Bahana Securities"],
   "status": "active",
-  "verified_at": "2026-12-13",
-  "updated_at": "2026-12-13"
+  "verified_at": "2026-12-17",
+  "updated_at": "2026-12-17"
 }
 ```
 
