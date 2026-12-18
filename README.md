@@ -61,7 +61,7 @@ open-data-public/
 ```json
 {
   "$schema": "../../schemas/idx_stocks.schema.json",
-  "schema_version": 3,
+  "schema_version": 4,
   "total": 5,
   "stocks": [ ... ]
 }
@@ -70,7 +70,7 @@ open-data-public/
 | Field | Tipe | Keterangan |
 |---|---|---|
 | `$schema` | string | Lokasi JSON Schema. Membuat editor seperti VS Code memberi validasi dan autocomplete otomatis. |
-| `schema_version` | integer | Versi format data. Naik hanya jika ada perubahan yang tidak kompatibel. Saat ini harus bernilai `3`. |
+| `schema_version` | integer | Versi format data. Naik hanya jika ada perubahan yang tidak kompatibel. Saat ini harus bernilai `4`. |
 | `total` | integer | Jumlah record di `stocks` (pemeriksaan integritas). Skema hanya memastikan nilainya bilangan bulat ≥ 0; kecocokannya dengan jumlah record diperiksa [terpisah](#validasi). |
 | `stocks` | array | Daftar saham. |
 
@@ -90,6 +90,8 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 | `provider_symbols` | object | | Pemetaan penyedia data → simbol di penyedia tersebut. Nama penyedia huruf kecil, angka, atau garis bawah. | `{"yahoo": "BBCA.JK"}` |
 | `sector` | object | ✅ | Sektor: `code` (huruf besar, diawali `IDX`) dan `name`. Lihat [daftar sektor](#kode-sektor). | `{"code": "IDXFINANCE", "name": "Keuangan"}` |
 | `sub_sector` | string | | Sub-sektor. | `Bank` |
+| `industry` | string | | Industri. | |
+| `sub_industry` | string | | Sub-industri. | |
 | `listing_board` | string | | Papan pencatatan, ditulis seperti di sumber. Nilainya belum diseragamkan oleh skema. | `Papan Utama` |
 | `listing_date` | date | | Tanggal pencatatan perdana. | `2000-05-31` |
 | `delisting_date` | date | ⚠️ | **Wajib** jika `status` = `delisted`. | |
@@ -97,6 +99,7 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 | `emails` | string[] | | Alamat email kontak perusahaan, misalnya hubungan investor. Format dasar `nama@domain.tld`, tanpa duplikat. | `["investor_relations@bca.co.id"]` |
 | `website` | string | | URL situs resmi, harus diawali `http://` atau `https://`. | `https://www.bca.co.id` |
 | `catalog` | string[] | | Label katalog dari sumber, **apa adanya** (disalin dari IDX). Isinya campuran: sub-sektor, papan, indeks, fitur perdagangan, dan label ESG. Tanpa duplikat. Ini **satu-satunya sumber keanggotaan indeks**; jenis tiap label didefinisikan di [`idx_catalog_tags.json`](#label-katalog-idx_catalog_tagsjson). | `["Bank", "LQ45", "IHSG"]` |
+| `underwriter` | string[] | | Daftar *underwriter* (penjamin emisi efek): pihak (individu, perusahaan sekuritas, atau lembaga keuangan) yang menilai, menanggung, atau menjamin risiko finansial dalam transaksi. Di pasar modal Indonesia dikenal sebagai penjamin emisi efek. Tanpa duplikat. | |
 | `status` | string | ✅ | `active`, `suspended`, atau `delisted`. | `active` |
 | `verified_at` | date | | Tanggal terakhir record dicocokkan dengan sumber resmi. **Ada = terverifikasi; tidak ada = belum diverifikasi.** | `2026-12-13` |
 | `sources` | object[] | | Sumber data: `url` (wajib, `http`/`https`), `name`, `retrieved_at`. Sangat disarankan jika `verified_at` diisi. | |
@@ -107,8 +110,8 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 ### Konvensi
 
 - Encoding **UTF-8**, indentasi 2 spasi.
-- Tanggal memakai format ISO 8601: `YYYY-MM-DD`.
-- Nama field memakai `snake_case`; kode (`code`, kode indeks, kode sektor) memakai huruf besar.
+- Tanggal memakai format ISO 8601: `YYYY-MM-DD`. Satu-satunya pengecualian adalah `tanggal peluncuran` di [`idx_catalog_tags.json`](#label-katalog-idx_catalog_tagsjson), yang memakai `DD-MM-YYYY`.
+- Nama field memakai `snake_case`; kode (`code`, kode indeks, kode sektor) memakai huruf besar. Pengecualian: field `tanggal peluncuran` di `idx_catalog_tags.json` memakai spasi, sesuai skema.
 - Record diurutkan berdasarkan `code`.
 - `code` bersifat unik di seluruh berkas.
 
@@ -117,10 +120,28 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 `catalog` menyimpan label apa adanya dari sumber, termasuk yang bukan indeks (mis. "Day Trade"). Untuk mengetahui jenis tiap label, ada satu file referensi yang mencatatnya **sekali saja**, tidak per saham:
 
 ```json
-{ "tag": "LQ45", "kind": "index" }
-{ "tag": "IDXQ30", "kind": "index", "name": "IDX Quality30" }
-{ "tag": "Day Trade", "kind": "feature" }
+{
+  "$schema": "../../schemas/idx_catalog_tags.schema.json",
+  "schema_version": 3,
+  "tags": [
+    { "tag": "LQ45", "kind": "index" },
+    { "tag": "IDXQ30", "kind": "index", "name": "IDX Quality30" },
+    { "tag": "Day Trade", "kind": "feature" }
+  ]
+}
 ```
+
+`schema_version` file ini (saat ini `3`) dihitung terpisah dari `idx_stocks.json` (saat ini `4`).
+
+Setiap item di `tags` memiliki field berikut (field lain ditolak oleh skema):
+
+| Field | Wajib | Keterangan |
+|---|:---:|---|
+| `tag` | ✅ | Label persis seperti di sumber. Pencocokan tidak membedakan huruf besar/kecil. |
+| `kind` | ✅ | Jenis label; lihat tabel di bawah. |
+| `name` | | Nama tampilan. Jika dihilangkan, dipakai label itu sendiri. |
+| `tanggal peluncuran` | | Tanggal peluncuran indeks, papan, atau fitur perdagangan, format `DD-MM-YYYY` (berbeda dari field tanggal lain yang memakai ISO 8601). Nama field ini mengandung spasi dan harus ditulis persis seperti itu. Dihilangkan jika tidak diketahui. |
+| `description` | | Deskripsi panjang. Dihilangkan jika tidak ada. |
 
 | `kind` | Arti |
 |---|---|
@@ -128,6 +149,8 @@ Kolom **Wajib** menunjukkan field yang harus ada. Field opsional yang nilainya t
 | `sector` | Kode sektor (misalnya `IDXFINANCE`, `IDXENERGY`), sudah tercermin di field `sector`. |
 | `board` | Papan pencatatan, sudah tercermin di `listing_board`. |
 | `sub_sector` | Sub-sektor, sudah tercermin di `sub_sector`. |
+| `industry` | Industri, sudah tercermin di `industry`. |
+| `sub_industry` | Sub-industri, sudah tercermin di `sub_industry`. |
 | `feature` | Fitur perdagangan. |
 | `other` | Tag lainnya |
 
@@ -192,13 +215,18 @@ Daftar `catalog` pada contoh ini dipersingkat; data aslinya lebih panjang.
 
 | Versi | Perubahan |
 |---|---|
+| 4 | Menambah field opsional `industry`, `sub_industry`, dan `underwriter`. Tidak ada field yang dihapus atau diubah. |
 | 3 | Field `indices` dihapus: keanggotaan indeks kini hanya ditulis di `catalog` dan diklasifikasikan lewat `idx_catalog_tags.json`. Kode `COMPOSITE` menjadi `IHSG` (ejaan IDX). |
 | 2 | Field `verified` (boolean) dihapus dan digantikan `verified_at` (tanggal). `email` (string) menjadi `emails` (array). Ditambahkan `catalog`. |
 | 1 | Versi awal. |
 
-Memakai versi 2? Jalankan `python3 scripts/migrate_idx_stocks_v2_to_v3.py data/finance/idx_stocks.json` (cadangan dibuat otomatis; tambahkan `--dry-run` untuk hanya melihat laporan).
+`idx_catalog_tags.json` punya penomoran versi sendiri (saat ini `3`). Penambahan nilai `kind` (`industry` dan `sub_industry`) bersifat kompatibel, jadi versinya tidak naik.
 
-Memakai versi 1? Ganti `"verified": true` menjadi `"verified_at": "<tanggal verifikasi>"`, hapus `"verified": false`, ubah `email` menjadi array `emails`, lalu naikkan `schema_version` ke 2 dan lanjutkan ke versi 3 seperti di atas.
+Memakai versi 3? Jalankan `python3 scripts/migrate_idx_stocks_v3_to_v4.py data/finance/idx_stocks.json` (cadangan `.v3.bak` dibuat otomatis; tambahkan `--dry-run` untuk hanya melihat laporan). Skrip hanya menaikkan `schema_version` ke `4` dan merapikan urutan field; field baru tidak diisi karena bersifat opsional. Mengubah `schema_version` secara manual juga cukup.
+
+Memakai versi 2? Jalankan `python3 scripts/migrate_idx_stocks_v2_to_v3.py data/finance/idx_stocks.json` (cadangan dibuat otomatis; tambahkan `--dry-run` untuk hanya melihat laporan), lalu lanjutkan seperti pada versi 3 di atas.
+
+Memakai versi 1? Ganti `"verified": true` menjadi `"verified_at": "<tanggal verifikasi>"`, hapus `"verified": false`, ubah `email` menjadi array `emails`, lalu naikkan `schema_version` ke 2 dan lanjutkan ke versi 3 dan 4 seperti di atas.
 
 ## Format data: `jatim_wilayah.json`
 
@@ -344,7 +372,9 @@ python3 scripts/validate_wilayah.py --gaps   # prefix kode, kode ganda, nama gan
 python3 scripts/check_catalog.py             # label catalog yang belum diklasifikasikan
 ```
 
-Skema `idx_stocks` menolak, antara lain: field yang tidak dikenal atau salah ketik nama field (termasuk field versi lama: `verified`, `email`, `indices`), `schema_version` selain `3`, kode saham huruf kecil, format tanggal selain `YYYY-MM-DD`, ISIN atau alamat email dengan format salah, URL yang tidak diawali `http(s)://`, nilai ganda di `aliases`, `emails`, atau `catalog`, dan `status: delisted` tanpa `delisting_date`.
+Skema `idx_stocks` menolak, antara lain: field yang tidak dikenal atau salah ketik nama field (termasuk field versi lama: `verified`, `email`, `indices`), `schema_version` selain `4`, kode saham huruf kecil, format tanggal selain `YYYY-MM-DD`, ISIN atau alamat email dengan format salah, URL yang tidak diawali `http(s)://`, nilai ganda di `aliases`, `emails`, atau `catalog`, dan `status: delisted` tanpa `delisting_date`.
+
+Skema `idx_catalog_tags` menolak, antara lain: `kind` di luar daftar (`index`, `sector`, `board`, `sub_sector`, `industry`, `sub_industry`, `feature`, `other`), `tanggal peluncuran` yang bukan `DD-MM-YYYY`, field yang tidak dikenal, dan `schema_version` selain `3`.
 
 Skema **tidak** bisa memeriksa hal yang melibatkan banyak record. Periksa dengan `jq` (masing-masing harus mencetak `true`):
 
