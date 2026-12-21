@@ -21841,6 +21841,3302 @@
           ]
         }
       ]
+    },
+    {
+      "kode_kabkota": "35.16",
+      "nama_kabkota": "KABUPATEN MOJOKERTO",
+      "kecamatan": [
+        {
+          "kode_kecamatan": "35.16.01",
+          "nama_kecamatan": "Jatirejo",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.01.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tawangrejo"
+            },
+            {
+              "kode_wilayah": "35.16.01.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Rejosari"
+            },
+            {
+              "kode_wilayah": "35.16.01.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jembul"
+            },
+            {
+              "kode_wilayah": "35.16.01.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Manting"
+            },
+            {
+              "kode_wilayah": "35.16.01.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberjati"
+            },
+            {
+              "kode_wilayah": "35.16.01.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Lebakjabung"
+            },
+            {
+              "kode_wilayah": "35.16.01.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bleberan"
+            },
+            {
+              "kode_wilayah": "35.16.01.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberagung"
+            },
+            {
+              "kode_wilayah": "35.16.01.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Baureno"
+            },
+            {
+              "kode_wilayah": "35.16.01.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatirejo"
+            },
+            {
+              "kode_wilayah": "35.16.01.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dukuhngarjo"
+            },
+            {
+              "kode_wilayah": "35.16.01.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gading"
+            },
+            {
+              "kode_wilayah": "35.16.01.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kumitir"
+            },
+            {
+              "kode_wilayah": "35.16.01.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumengko"
+            },
+            {
+              "kode_wilayah": "35.16.01.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gebangsari"
+            },
+            {
+              "kode_wilayah": "35.16.01.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dinoyo"
+            },
+            {
+              "kode_wilayah": "35.16.01.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Padangasri"
+            },
+            {
+              "kode_wilayah": "35.16.01.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojogeneng"
+            },
+            {
+              "kode_wilayah": "35.16.01.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangjeruk"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.02",
+          "nama_kecamatan": "Gondang",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.02.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gumeng"
+            },
+            {
+              "kode_wilayah": "35.16.02.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Begaganlimo"
+            },
+            {
+              "kode_wilayah": "35.16.02.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kalikatir"
+            },
+            {
+              "kode_wilayah": "35.16.02.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dilem"
+            },
+            {
+              "kode_wilayah": "35.16.02.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngembat"
+            },
+            {
+              "kode_wilayah": "35.16.02.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatidukuh"
+            },
+            {
+              "kode_wilayah": "35.16.02.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bening"
+            },
+            {
+              "kode_wilayah": "35.16.02.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangkuten"
+            },
+            {
+              "kode_wilayah": "35.16.02.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tawar"
+            },
+            {
+              "kode_wilayah": "35.16.02.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pohjejer"
+            },
+            {
+              "kode_wilayah": "35.16.02.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonoploso"
+            },
+            {
+              "kode_wilayah": "35.16.02.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pugeran"
+            },
+            {
+              "kode_wilayah": "35.16.02.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gondang"
+            },
+            {
+              "kode_wilayah": "35.16.02.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebontunggul"
+            },
+            {
+              "kode_wilayah": "35.16.02.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kemasantani"
+            },
+            {
+              "kode_wilayah": "35.16.02.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Padi"
+            },
+            {
+              "kode_wilayah": "35.16.02.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bakalan"
+            },
+            {
+              "kode_wilayah": "35.16.02.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Centong"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.03",
+          "nama_kecamatan": "Pacet",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.03.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kemiri"
+            },
+            {
+              "kode_wilayah": "35.16.03.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wiyu"
+            },
+            {
+              "kode_wilayah": "35.16.03.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kesimantengah"
+            },
+            {
+              "kode_wilayah": "35.16.03.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sajen"
+            },
+            {
+              "kode_wilayah": "35.16.03.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pacet"
+            },
+            {
+              "kode_wilayah": "35.16.03.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Padusan"
+            },
+            {
+              "kode_wilayah": "35.16.03.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cepokolimo"
+            },
+            {
+              "kode_wilayah": "35.16.03.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Claket"
+            },
+            {
+              "kode_wilayah": "35.16.03.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cembor"
+            },
+            {
+              "kode_wilayah": "35.16.03.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Nogosari"
+            },
+            {
+              "kode_wilayah": "35.16.03.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kembangbelor"
+            },
+            {
+              "kode_wilayah": "35.16.03.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokembang"
+            },
+            {
+              "kode_wilayah": "35.16.03.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bendunganjati"
+            },
+            {
+              "kode_wilayah": "35.16.03.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Petak"
+            },
+            {
+              "kode_wilayah": "35.16.03.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Candiwatu"
+            },
+            {
+              "kode_wilayah": "35.16.03.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Warugunung"
+            },
+            {
+              "kode_wilayah": "35.16.03.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanjungkenongo"
+            },
+            {
+              "kode_wilayah": "35.16.03.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberkembar"
+            },
+            {
+              "kode_wilayah": "35.16.03.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kuripansari"
+            },
+            {
+              "kode_wilayah": "35.16.03.2020",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pandanarum"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.04",
+          "nama_kecamatan": "Trawas",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.04.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ketapanrame"
+            },
+            {
+              "kode_wilayah": "35.16.04.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Trawas"
+            },
+            {
+              "kode_wilayah": "35.16.04.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Selotapak"
+            },
+            {
+              "kode_wilayah": "35.16.04.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tamiajeng"
+            },
+            {
+              "kode_wilayah": "35.16.04.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kesiman"
+            },
+            {
+              "kode_wilayah": "35.16.04.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Belik"
+            },
+            {
+              "kode_wilayah": "35.16.04.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Duyung"
+            },
+            {
+              "kode_wilayah": "35.16.04.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Penanggungan"
+            },
+            {
+              "kode_wilayah": "35.16.04.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungudi"
+            },
+            {
+              "kode_wilayah": "35.16.04.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukosari"
+            },
+            {
+              "kode_wilayah": "35.16.04.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatijejer"
+            },
+            {
+              "kode_wilayah": "35.16.04.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sugeng"
+            },
+            {
+              "kode_wilayah": "35.16.04.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Seloliman"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.05",
+          "nama_kecamatan": "Ngoro",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.05.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Srigading"
+            },
+            {
+              "kode_wilayah": "35.16.05.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kesemen"
+            },
+            {
+              "kode_wilayah": "35.16.05.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kutogirang"
+            },
+            {
+              "kode_wilayah": "35.16.05.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Lolawang"
+            },
+            {
+              "kode_wilayah": "35.16.05.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wotoanmasjedong"
+            },
+            {
+              "kode_wilayah": "35.16.05.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanjungrono"
+            },
+            {
+              "kode_wilayah": "35.16.05.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kunjorowesi"
+            },
+            {
+              "kode_wilayah": "35.16.05.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Manduro Manggunggajah"
+            },
+            {
+              "kode_wilayah": "35.16.05.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonosari"
+            },
+            {
+              "kode_wilayah": "35.16.05.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngoro"
+            },
+            {
+              "kode_wilayah": "35.16.05.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sedati"
+            },
+            {
+              "kode_wilayah": "35.16.05.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Purwojati"
+            },
+            {
+              "kode_wilayah": "35.16.05.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jasem"
+            },
+            {
+              "kode_wilayah": "35.16.05.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukoanyar"
+            },
+            {
+              "kode_wilayah": "35.16.05.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bandarasri"
+            },
+            {
+              "kode_wilayah": "35.16.05.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kembangsri"
+            },
+            {
+              "kode_wilayah": "35.16.05.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Candiharjo"
+            },
+            {
+              "kode_wilayah": "35.16.05.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watesnegoro"
+            },
+            {
+              "kode_wilayah": "35.16.05.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tambakrejo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.06",
+          "nama_kecamatan": "Pungging",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.06.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Purworejo"
+            },
+            {
+              "kode_wilayah": "35.16.06.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojorejo"
+            },
+            {
+              "kode_wilayah": "35.16.06.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Curahmojo"
+            },
+            {
+              "kode_wilayah": "35.16.06.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sekargadung"
+            },
+            {
+              "kode_wilayah": "35.16.06.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tempuran"
+            },
+            {
+              "kode_wilayah": "35.16.06.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatilangkung"
+            },
+            {
+              "kode_wilayah": "35.16.06.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjartanggul"
+            },
+            {
+              "kode_wilayah": "35.16.06.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kalipuro"
+            },
+            {
+              "kode_wilayah": "35.16.06.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Randuharjo"
+            },
+            {
+              "kode_wilayah": "35.16.06.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kembangringgit"
+            },
+            {
+              "kode_wilayah": "35.16.06.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pungging"
+            },
+            {
+              "kode_wilayah": "35.16.06.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Lebaksono"
+            },
+            {
+              "kode_wilayah": "35.16.06.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tunggalpager"
+            },
+            {
+              "kode_wilayah": "35.16.06.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongmasin"
+            },
+            {
+              "kode_wilayah": "35.16.06.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jabontegal"
+            },
+            {
+              "kode_wilayah": "35.16.06.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungmungal"
+            },
+            {
+              "kode_wilayah": "35.16.06.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watukenongo"
+            },
+            {
+              "kode_wilayah": "35.16.06.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngrame"
+            },
+            {
+              "kode_wilayah": "35.16.06.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bangun"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.07",
+          "nama_kecamatan": "Kutorejo",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.07.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Payungrejo"
+            },
+            {
+              "kode_wilayah": "35.16.07.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Simbaringin"
+            },
+            {
+              "kode_wilayah": "35.16.07.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sampangagung"
+            },
+            {
+              "kode_wilayah": "35.16.07.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jiyu"
+            },
+            {
+              "kode_wilayah": "35.16.07.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pesanggrahan"
+            },
+            {
+              "kode_wilayah": "35.16.07.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Windurejo"
+            },
+            {
+              "kode_wilayah": "35.16.07.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kertosari"
+            },
+            {
+              "kode_wilayah": "35.16.07.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuharum"
+            },
+            {
+              "kode_wilayah": "35.16.07.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gedangan"
+            },
+            {
+              "kode_wilayah": "35.16.07.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kutorejo"
+            },
+            {
+              "kode_wilayah": "35.16.07.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangdiyeng"
+            },
+            {
+              "kode_wilayah": "35.16.07.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sawo"
+            },
+            {
+              "kode_wilayah": "35.16.07.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonodadi"
+            },
+            {
+              "kode_wilayah": "35.16.07.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Singowangi"
+            },
+            {
+              "kode_wilayah": "35.16.07.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhpandak"
+            },
+            {
+              "kode_wilayah": "35.16.07.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangasem"
+            },
+            {
+              "kode_wilayah": "35.16.07.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kaligoro"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.08",
+          "nama_kecamatan": "Mojosari",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.08.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbertanggul"
+            },
+            {
+              "kode_wilayah": "35.16.08.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Belahantengah"
+            },
+            {
+              "kode_wilayah": "35.16.08.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Awang-awang"
+            },
+            {
+              "kode_wilayah": "35.16.08.1004",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Kauman"
+            },
+            {
+              "kode_wilayah": "35.16.08.1005",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Sarirejo"
+            },
+            {
+              "kode_wilayah": "35.16.08.1006",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Sawahan"
+            },
+            {
+              "kode_wilayah": "35.16.08.1007",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Mojosari"
+            },
+            {
+              "kode_wilayah": "35.16.08.1008",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Wonokusumo"
+            },
+            {
+              "kode_wilayah": "35.16.08.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Seduri"
+            },
+            {
+              "kode_wilayah": "35.16.08.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojosulur"
+            },
+            {
+              "kode_wilayah": "35.16.08.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Randubango"
+            },
+            {
+              "kode_wilayah": "35.16.08.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jotangan"
+            },
+            {
+              "kode_wilayah": "35.16.08.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Menanggal"
+            },
+            {
+              "kode_wilayah": "35.16.08.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pekukuhan"
+            },
+            {
+              "kode_wilayah": "35.16.08.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Modopuro"
+            },
+            {
+              "kode_wilayah": "35.16.08.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebondalem"
+            },
+            {
+              "kode_wilayah": "35.16.08.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunggempol"
+            },
+            {
+              "kode_wilayah": "35.16.08.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngimbangan"
+            },
+            {
+              "kode_wilayah": "35.16.08.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Leminggir"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.09",
+          "nama_kecamatan": "Dlanggu",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.09.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Punggul"
+            },
+            {
+              "kode_wilayah": "35.16.09.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kalen"
+            },
+            {
+              "kode_wilayah": "35.16.09.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunggede"
+            },
+            {
+              "kode_wilayah": "35.16.09.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokarang"
+            },
+            {
+              "kode_wilayah": "35.16.09.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Segunung"
+            },
+            {
+              "kode_wilayah": "35.16.09.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Talok"
+            },
+            {
+              "kode_wilayah": "35.16.09.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbersono"
+            },
+            {
+              "kode_wilayah": "35.16.09.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sambilawang"
+            },
+            {
+              "kode_wilayah": "35.16.09.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jrambe"
+            },
+            {
+              "kode_wilayah": "35.16.09.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Randugenengan"
+            },
+            {
+              "kode_wilayah": "35.16.09.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pohkecik"
+            },
+            {
+              "kode_wilayah": "35.16.09.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dlanggu"
+            },
+            {
+              "kode_wilayah": "35.16.09.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngembeh"
+            },
+            {
+              "kode_wilayah": "35.16.09.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberkarang"
+            },
+            {
+              "kode_wilayah": "35.16.09.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunglengkong"
+            },
+            {
+              "kode_wilayah": "35.16.09.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tumapel"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.10",
+          "nama_kecamatan": "Bangsal",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.10.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pacing"
+            },
+            {
+              "kode_wilayah": "35.16.10.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberwono"
+            },
+            {
+              "kode_wilayah": "35.16.10.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunguneng"
+            },
+            {
+              "kode_wilayah": "35.16.10.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kutoporong"
+            },
+            {
+              "kode_wilayah": "35.16.10.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngastemi"
+            },
+            {
+              "kode_wilayah": "35.16.10.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Peterongan"
+            },
+            {
+              "kode_wilayah": "35.16.10.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bangsal"
+            },
+            {
+              "kode_wilayah": "35.16.10.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbertebu"
+            },
+            {
+              "kode_wilayah": "35.16.10.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidomulyo"
+            },
+            {
+              "kode_wilayah": "35.16.10.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gayam"
+            },
+            {
+              "kode_wilayah": "35.16.10.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tinggarbuntut"
+            },
+            {
+              "kode_wilayah": "35.16.10.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pekuwon"
+            },
+            {
+              "kode_wilayah": "35.16.10.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Salen"
+            },
+            {
+              "kode_wilayah": "35.16.10.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mejoyo"
+            },
+            {
+              "kode_wilayah": "35.16.10.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngrowo"
+            },
+            {
+              "kode_wilayah": "35.16.10.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Puloniti"
+            },
+            {
+              "kode_wilayah": "35.16.10.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojotamping"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.11",
+          "nama_kecamatan": "Puri",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.11.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tampungrejo"
+            },
+            {
+              "kode_wilayah": "35.16.11.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plososari"
+            },
+            {
+              "kode_wilayah": "35.16.11.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kintelan"
+            },
+            {
+              "kode_wilayah": "35.16.11.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brayung"
+            },
+            {
+              "kode_wilayah": "35.16.11.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ketemasdungus"
+            },
+            {
+              "kode_wilayah": "35.16.11.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Puri"
+            },
+            {
+              "kode_wilayah": "35.16.11.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tangunan"
+            },
+            {
+              "kode_wilayah": "35.16.11.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebonagung"
+            },
+            {
+              "kode_wilayah": "35.16.11.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbergirang"
+            },
+            {
+              "kode_wilayah": "35.16.11.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mlaten"
+            },
+            {
+              "kode_wilayah": "35.16.11.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Medali"
+            },
+            {
+              "kode_wilayah": "35.16.11.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongmojo"
+            },
+            {
+              "kode_wilayah": "35.16.11.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumolawang"
+            },
+            {
+              "kode_wilayah": "35.16.11.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tambakagung"
+            },
+            {
+              "kode_wilayah": "35.16.11.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjaragung"
+            },
+            {
+              "kode_wilayah": "35.16.11.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kenanten"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.12",
+          "nama_kecamatan": "Trowulan",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.12.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jambuwok"
+            },
+            {
+              "kode_wilayah": "35.16.12.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Domas"
+            },
+            {
+              "kode_wilayah": "35.16.12.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Beloh"
+            },
+            {
+              "kode_wilayah": "35.16.12.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Temon"
+            },
+            {
+              "kode_wilayah": "35.16.12.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pakis"
+            },
+            {
+              "kode_wilayah": "35.16.12.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sentonorejo"
+            },
+            {
+              "kode_wilayah": "35.16.12.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Trowulan"
+            },
+            {
+              "kode_wilayah": "35.16.12.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bejijong"
+            },
+            {
+              "kode_wilayah": "35.16.12.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kejagan"
+            },
+            {
+              "kode_wilayah": "35.16.12.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatipasar"
+            },
+            {
+              "kode_wilayah": "35.16.12.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watesumpak"
+            },
+            {
+              "kode_wilayah": "35.16.12.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonorejo"
+            },
+            {
+              "kode_wilayah": "35.16.12.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Panggih"
+            },
+            {
+              "kode_wilayah": "35.16.12.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tawangsari"
+            },
+            {
+              "kode_wilayah": "35.16.12.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bicak"
+            },
+            {
+              "kode_wilayah": "35.16.12.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongwono"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.13",
+          "nama_kecamatan": "Sooko",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.13.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gemekan"
+            },
+            {
+              "kode_wilayah": "35.16.13.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Blimbingsari"
+            },
+            {
+              "kode_wilayah": "35.16.13.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brangkal"
+            },
+            {
+              "kode_wilayah": "35.16.13.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungmaling"
+            },
+            {
+              "kode_wilayah": "35.16.13.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Klinterejo"
+            },
+            {
+              "kode_wilayah": "35.16.13.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Modongan"
+            },
+            {
+              "kode_wilayah": "35.16.13.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sambiroto"
+            },
+            {
+              "kode_wilayah": "35.16.13.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jampirogo"
+            },
+            {
+              "kode_wilayah": "35.16.13.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Japan"
+            },
+            {
+              "kode_wilayah": "35.16.13.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sooko"
+            },
+            {
+              "kode_wilayah": "35.16.13.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wringinrejo"
+            },
+            {
+              "kode_wilayah": "35.16.13.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangkedawang"
+            },
+            {
+              "kode_wilayah": "35.16.13.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojoranu"
+            },
+            {
+              "kode_wilayah": "35.16.13.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tempuran"
+            },
+            {
+              "kode_wilayah": "35.16.13.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngingasrembyong"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.14",
+          "nama_kecamatan": "Gedeg",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.14.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngareskidul"
+            },
+            {
+              "kode_wilayah": "35.16.14.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gembongan"
+            },
+            {
+              "kode_wilayah": "35.16.14.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gempolkerep"
+            },
+            {
+              "kode_wilayah": "35.16.14.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bandung"
+            },
+            {
+              "kode_wilayah": "35.16.14.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gedeg"
+            },
+            {
+              "kode_wilayah": "35.16.14.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pagerluyung"
+            },
+            {
+              "kode_wilayah": "35.16.14.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kemantren"
+            },
+            {
+              "kode_wilayah": "35.16.14.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Terusan"
+            },
+            {
+              "kode_wilayah": "35.16.14.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidoharjo"
+            },
+            {
+              "kode_wilayah": "35.16.14.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongsari"
+            },
+            {
+              "kode_wilayah": "35.16.14.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Batankrajan"
+            },
+            {
+              "kode_wilayah": "35.16.14.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pagerjo"
+            },
+            {
+              "kode_wilayah": "35.16.14.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jerukseger"
+            },
+            {
+              "kode_wilayah": "35.16.14.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Beratwetan"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.15",
+          "nama_kecamatan": "Kemlagi",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.15.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watesprojo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Betro"
+            },
+            {
+              "kode_wilayah": "35.16.15.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungsari"
+            },
+            {
+              "kode_wilayah": "35.16.15.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojojajar"
+            },
+            {
+              "kode_wilayah": "35.16.15.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Beratkulon"
+            },
+            {
+              "kode_wilayah": "35.16.15.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojosarirejo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojowiryo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojowatesrejo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojogebang"
+            },
+            {
+              "kode_wilayah": "35.16.15.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojopilang"
+            },
+            {
+              "kode_wilayah": "35.16.15.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokusumo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Japanan"
+            },
+            {
+              "kode_wilayah": "35.16.15.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokumpul"
+            },
+            {
+              "kode_wilayah": "35.16.15.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanjungan"
+            },
+            {
+              "kode_wilayah": "35.16.15.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojorejo"
+            },
+            {
+              "kode_wilayah": "35.16.15.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojodadi"
+            },
+            {
+              "kode_wilayah": "35.16.15.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kemlagi"
+            },
+            {
+              "kode_wilayah": "35.16.15.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojowono"
+            },
+            {
+              "kode_wilayah": "35.16.15.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pandankrajan"
+            },
+            {
+              "kode_wilayah": "35.16.15.2020",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojodowo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.16",
+          "nama_kecamatan": "Jetis",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.16.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mlirip"
+            },
+            {
+              "kode_wilayah": "35.16.16.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Penompo"
+            },
+            {
+              "kode_wilayah": "35.16.16.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Canggu"
+            },
+            {
+              "kode_wilayah": "35.16.16.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngabar"
+            },
+            {
+              "kode_wilayah": "35.16.16.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjarsari"
+            },
+            {
+              "kode_wilayah": "35.16.16.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sawo"
+            },
+            {
+              "kode_wilayah": "35.16.16.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojorejo"
+            },
+            {
+              "kode_wilayah": "35.16.16.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jolotundo"
+            },
+            {
+              "kode_wilayah": "35.16.16.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kupang"
+            },
+            {
+              "kode_wilayah": "35.16.16.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bendung"
+            },
+            {
+              "kode_wilayah": "35.16.16.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojolebak"
+            },
+            {
+              "kode_wilayah": "35.16.16.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Parengan"
+            },
+            {
+              "kode_wilayah": "35.16.16.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jetis"
+            },
+            {
+              "kode_wilayah": "35.16.16.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Perning"
+            },
+            {
+              "kode_wilayah": "35.16.16.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidorejo"
+            },
+            {
+              "kode_wilayah": "35.16.16.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Lakardowo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.17",
+          "nama_kecamatan": "Dawarblandong",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.17.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cendoro"
+            },
+            {
+              "kode_wilayah": "35.16.17.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Simongagrok"
+            },
+            {
+              "kode_wilayah": "35.16.17.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberwuluh"
+            },
+            {
+              "kode_wilayah": "35.16.17.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Talunblandong"
+            },
+            {
+              "kode_wilayah": "35.16.17.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cinandang"
+            },
+            {
+              "kode_wilayah": "35.16.17.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gunungsari"
+            },
+            {
+              "kode_wilayah": "35.16.17.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dawarblandong"
+            },
+            {
+              "kode_wilayah": "35.16.17.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulorejo"
+            },
+            {
+              "kode_wilayah": "35.16.17.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatirowo"
+            },
+            {
+              "kode_wilayah": "35.16.17.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Suru"
+            },
+            {
+              "kode_wilayah": "35.16.17.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bangeran"
+            },
+            {
+              "kode_wilayah": "35.16.17.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pucuk"
+            },
+            {
+              "kode_wilayah": "35.16.17.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banyulegi"
+            },
+            {
+              "kode_wilayah": "35.16.17.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gunungan"
+            },
+            {
+              "kode_wilayah": "35.16.17.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brayublandong"
+            },
+            {
+              "kode_wilayah": "35.16.17.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Madureso"
+            },
+            {
+              "kode_wilayah": "35.16.17.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Temuireng"
+            },
+            {
+              "kode_wilayah": "35.16.17.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Randegan"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.16.18",
+          "nama_kecamatan": "Mojoanyar",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.16.18.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sadartengah"
+            },
+            {
+              "kode_wilayah": "35.16.18.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Lengkong"
+            },
+            {
+              "kode_wilayah": "35.16.18.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhanyar"
+            },
+            {
+              "kode_wilayah": "35.16.18.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberjati"
+            },
+            {
+              "kode_wilayah": "35.16.18.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gebangmalang"
+            },
+            {
+              "kode_wilayah": "35.16.18.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jabon"
+            },
+            {
+              "kode_wilayah": "35.16.18.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngarjo"
+            },
+            {
+              "kode_wilayah": "35.16.18.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wunut"
+            },
+            {
+              "kode_wilayah": "35.16.18.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kwedenkembar"
+            },
+            {
+              "kode_wilayah": "35.16.18.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jumeneng"
+            },
+            {
+              "kode_wilayah": "35.16.18.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kwatu"
+            },
+            {
+              "kode_wilayah": "35.16.18.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gayaman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kode_kabkota": "35.17",
+      "nama_kabkota": "KABUPATEN JOMBANG",
+      "kecamatan": [
+        {
+          "kode_kecamatan": "35.17.01",
+          "nama_kecamatan": "Perak",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.01.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jantiganggong"
+            },
+            {
+              "kode_wilayah": "35.17.01.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhkanjang"
+            },
+            {
+              "kode_wilayah": "35.17.01.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberagung"
+            },
+            {
+              "kode_wilayah": "35.17.01.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pagerwojo"
+            },
+            {
+              "kode_wilayah": "35.17.01.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Perak"
+            },
+            {
+              "kode_wilayah": "35.17.01.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sembung"
+            },
+            {
+              "kode_wilayah": "35.17.01.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Glagahan"
+            },
+            {
+              "kode_wilayah": "35.17.01.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kalangsemanding"
+            },
+            {
+              "kode_wilayah": "35.17.01.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gadingmangu"
+            },
+            {
+              "kode_wilayah": "35.17.01.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plosogenuk"
+            },
+            {
+              "kode_wilayah": "35.17.01.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukorejo"
+            },
+            {
+              "kode_wilayah": "35.17.01.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Temuwulan"
+            },
+            {
+              "kode_wilayah": "35.17.01.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cangkringrandu"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.02",
+          "nama_kecamatan": "Gudo",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.02.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pucangro"
+            },
+            {
+              "kode_wilayah": "35.17.02.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungturi"
+            },
+            {
+              "kode_wilayah": "35.17.02.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Japanan"
+            },
+            {
+              "kode_wilayah": "35.17.02.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Blimbing"
+            },
+            {
+              "kode_wilayah": "35.17.02.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mentaos"
+            },
+            {
+              "kode_wilayah": "35.17.02.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukoiber"
+            },
+            {
+              "kode_wilayah": "35.17.02.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukopinggir"
+            },
+            {
+              "kode_wilayah": "35.17.02.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bugasur Kedaleman"
+            },
+            {
+              "kode_wilayah": "35.17.02.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gudo"
+            },
+            {
+              "kode_wilayah": "35.17.02.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pesanggrahan"
+            },
+            {
+              "kode_wilayah": "35.17.02.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wangkalkepuh"
+            },
+            {
+              "kode_wilayah": "35.17.02.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Krembangan"
+            },
+            {
+              "kode_wilayah": "35.17.02.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sepanyul"
+            },
+            {
+              "kode_wilayah": "35.17.02.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Godong"
+            },
+            {
+              "kode_wilayah": "35.17.02.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mejoyolosari"
+            },
+            {
+              "kode_wilayah": "35.17.02.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plumbon Gambang"
+            },
+            {
+              "kode_wilayah": "35.17.02.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gempollegundi"
+            },
+            {
+              "kode_wilayah": "35.17.02.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanggungan"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.03",
+          "nama_kecamatan": "Ngoro",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.03.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jombok"
+            },
+            {
+              "kode_wilayah": "35.17.03.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Genukwatu"
+            },
+            {
+              "kode_wilayah": "35.17.03.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Rejoagung"
+            },
+            {
+              "kode_wilayah": "35.17.03.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kauman"
+            },
+            {
+              "kode_wilayah": "35.17.03.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngoro"
+            },
+            {
+              "kode_wilayah": "35.17.03.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Badang"
+            },
+            {
+              "kode_wilayah": "35.17.03.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulorejo"
+            },
+            {
+              "kode_wilayah": "35.17.03.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banyuarang"
+            },
+            {
+              "kode_wilayah": "35.17.03.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidowarek"
+            },
+            {
+              "kode_wilayah": "35.17.03.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gajah"
+            },
+            {
+              "kode_wilayah": "35.17.03.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kesamben"
+            },
+            {
+              "kode_wilayah": "35.17.03.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kertorejo"
+            },
+            {
+              "kode_wilayah": "35.17.03.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sugihwaras"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.04",
+          "nama_kecamatan": "Bareng",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.04.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebondalem"
+            },
+            {
+              "kode_wilayah": "35.17.04.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mundusewu"
+            },
+            {
+              "kode_wilayah": "35.17.04.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pakel"
+            },
+            {
+              "kode_wilayah": "35.17.04.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangan"
+            },
+            {
+              "kode_wilayah": "35.17.04.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngampungan"
+            },
+            {
+              "kode_wilayah": "35.17.04.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jenisgelaran"
+            },
+            {
+              "kode_wilayah": "35.17.04.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bareng"
+            },
+            {
+              "kode_wilayah": "35.17.04.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tebel"
+            },
+            {
+              "kode_wilayah": "35.17.04.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojotengah"
+            },
+            {
+              "kode_wilayah": "35.17.04.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjaragung"
+            },
+            {
+              "kode_wilayah": "35.17.04.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Nglebak"
+            },
+            {
+              "kode_wilayah": "35.17.04.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngrimbi"
+            },
+            {
+              "kode_wilayah": "35.17.04.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulosari"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.05",
+          "nama_kecamatan": "Wonosalam",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.05.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Galengdowo"
+            },
+            {
+              "kode_wilayah": "35.17.05.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonomerto"
+            },
+            {
+              "kode_wilayah": "35.17.05.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jarak"
+            },
+            {
+              "kode_wilayah": "35.17.05.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sambirejo"
+            },
+            {
+              "kode_wilayah": "35.17.05.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonosalam"
+            },
+            {
+              "kode_wilayah": "35.17.05.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Carangwulung"
+            },
+            {
+              "kode_wilayah": "35.17.05.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wonokerto"
+            },
+            {
+              "kode_wilayah": "35.17.05.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberjo"
+            },
+            {
+              "kode_wilayah": "35.17.05.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Panglungan"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.06",
+          "nama_kecamatan": "Mojoagung",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.06.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunglumpang"
+            },
+            {
+              "kode_wilayah": "35.17.06.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dukuhmojo"
+            },
+            {
+              "kode_wilayah": "35.17.06.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangwinongan"
+            },
+            {
+              "kode_wilayah": "35.17.06.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kademangan"
+            },
+            {
+              "kode_wilayah": "35.17.06.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Janti"
+            },
+            {
+              "kode_wilayah": "35.17.06.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tejo"
+            },
+            {
+              "kode_wilayah": "35.17.06.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gambiran"
+            },
+            {
+              "kode_wilayah": "35.17.06.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kauman"
+            },
+            {
+              "kode_wilayah": "35.17.06.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojotrisno"
+            },
+            {
+              "kode_wilayah": "35.17.06.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanggalrejo"
+            },
+            {
+              "kode_wilayah": "35.17.06.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dukuhdimoro"
+            },
+            {
+              "kode_wilayah": "35.17.06.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Miagan"
+            },
+            {
+              "kode_wilayah": "35.17.06.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mancilan"
+            },
+            {
+              "kode_wilayah": "35.17.06.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Betek"
+            },
+            {
+              "kode_wilayah": "35.17.06.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karobelah"
+            },
+            {
+              "kode_wilayah": "35.17.06.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Murukan"
+            },
+            {
+              "kode_wilayah": "35.17.06.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Johowinong"
+            },
+            {
+              "kode_wilayah": "35.17.06.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Seketi"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.07",
+          "nama_kecamatan": "Mojowarno",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.07.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungpari"
+            },
+            {
+              "kode_wilayah": "35.17.07.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karanglo"
+            },
+            {
+              "kode_wilayah": "35.17.07.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Latsari"
+            },
+            {
+              "kode_wilayah": "35.17.07.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojowarno"
+            },
+            {
+              "kode_wilayah": "35.17.07.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Penggaron"
+            },
+            {
+              "kode_wilayah": "35.17.07.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojoduwur"
+            },
+            {
+              "kode_wilayah": "35.17.07.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojowangi"
+            },
+            {
+              "kode_wilayah": "35.17.07.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gondek"
+            },
+            {
+              "kode_wilayah": "35.17.07.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gedangan"
+            },
+            {
+              "kode_wilayah": "35.17.07.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojojejer"
+            },
+            {
+              "kode_wilayah": "35.17.07.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Japanan"
+            },
+            {
+              "kode_wilayah": "35.17.07.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Menganto"
+            },
+            {
+              "kode_wilayah": "35.17.07.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Grobogan"
+            },
+            {
+              "kode_wilayah": "35.17.07.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Rejoslamet"
+            },
+            {
+              "kode_wilayah": "35.17.07.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Selorejo"
+            },
+            {
+              "kode_wilayah": "35.17.07.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidokerto"
+            },
+            {
+              "kode_wilayah": "35.17.07.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukomulyo"
+            },
+            {
+              "kode_wilayah": "35.17.07.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Catakgayam"
+            },
+            {
+              "kode_wilayah": "35.17.07.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wringinpitu"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.08",
+          "nama_kecamatan": "Diwek",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.08.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kayangan"
+            },
+            {
+              "kode_wilayah": "35.17.08.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Puton"
+            },
+            {
+              "kode_wilayah": "35.17.08.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bendet"
+            },
+            {
+              "kode_wilayah": "35.17.08.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bulurejo"
+            },
+            {
+              "kode_wilayah": "35.17.08.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Grogol"
+            },
+            {
+              "kode_wilayah": "35.17.08.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatirejo"
+            },
+            {
+              "kode_wilayah": "35.17.08.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cukir"
+            },
+            {
+              "kode_wilayah": "35.17.08.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kwaran"
+            },
+            {
+              "kode_wilayah": "35.17.08.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watugaluh"
+            },
+            {
+              "kode_wilayah": "35.17.08.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pundong"
+            },
+            {
+              "kode_wilayah": "35.17.08.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Diwek"
+            },
+            {
+              "kode_wilayah": "35.17.08.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bandung"
+            },
+            {
+              "kode_wilayah": "35.17.08.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedawong"
+            },
+            {
+              "kode_wilayah": "35.17.08.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngudirejo"
+            },
+            {
+              "kode_wilayah": "35.17.08.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ceweng"
+            },
+            {
+              "kode_wilayah": "35.17.08.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongbesuk"
+            },
+            {
+              "kode_wilayah": "35.17.08.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pandanwangi"
+            },
+            {
+              "kode_wilayah": "35.17.08.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brambang"
+            },
+            {
+              "kode_wilayah": "35.17.08.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatipelem"
+            },
+            {
+              "kode_wilayah": "35.17.08.2020",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Keras"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.09",
+          "nama_kecamatan": "Jombang",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.09.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojongapit"
+            },
+            {
+              "kode_wilayah": "35.17.09.1002",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Jombatan"
+            },
+            {
+              "kode_wilayah": "35.17.09.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plandi"
+            },
+            {
+              "kode_wilayah": "35.17.09.1004",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Kaliwungu"
+            },
+            {
+              "kode_wilayah": "35.17.09.1005",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Jelakombo"
+            },
+            {
+              "kode_wilayah": "35.17.09.1006",
+              "jenis_wilayah": "Kelurahan",
+              "nama_desakel": "Kepanjen"
+            },
+            {
+              "kode_wilayah": "35.17.09.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepatihan"
+            },
+            {
+              "kode_wilayah": "35.17.09.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulolor"
+            },
+            {
+              "kode_wilayah": "35.17.09.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sengon"
+            },
+            {
+              "kode_wilayah": "35.17.09.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tunggorono"
+            },
+            {
+              "kode_wilayah": "35.17.09.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Denanyar"
+            },
+            {
+              "kode_wilayah": "35.17.09.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jombang"
+            },
+            {
+              "kode_wilayah": "35.17.09.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Candimulyo"
+            },
+            {
+              "kode_wilayah": "35.17.09.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tambakrejo"
+            },
+            {
+              "kode_wilayah": "35.17.09.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjardowo"
+            },
+            {
+              "kode_wilayah": "35.17.09.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sambongdukuh"
+            },
+            {
+              "kode_wilayah": "35.17.09.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dapurkejambon"
+            },
+            {
+              "kode_wilayah": "35.17.09.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jabon"
+            },
+            {
+              "kode_wilayah": "35.17.09.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plosogeneng"
+            },
+            {
+              "kode_wilayah": "35.17.09.2020",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberjo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.10",
+          "nama_kecamatan": "Peterongan",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.10.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Peterongan"
+            },
+            {
+              "kode_wilayah": "35.17.10.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Keplaksari"
+            },
+            {
+              "kode_wilayah": "35.17.10.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhkembeng"
+            },
+            {
+              "kode_wilayah": "35.17.10.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mancar"
+            },
+            {
+              "kode_wilayah": "35.17.10.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tugusumberjo"
+            },
+            {
+              "kode_wilayah": "35.17.10.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Morosunggingan"
+            },
+            {
+              "kode_wilayah": "35.17.10.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebontemu"
+            },
+            {
+              "kode_wilayah": "35.17.10.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dukuhklopo"
+            },
+            {
+              "kode_wilayah": "35.17.10.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanjunggunung"
+            },
+            {
+              "kode_wilayah": "35.17.10.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bongkot"
+            },
+            {
+              "kode_wilayah": "35.17.10.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Senden"
+            },
+            {
+              "kode_wilayah": "35.17.10.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngrandulor"
+            },
+            {
+              "kode_wilayah": "35.17.10.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tengaran"
+            },
+            {
+              "kode_wilayah": "35.17.10.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberagung"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.11",
+          "nama_kecamatan": "Sumobito",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.11.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plosokerep"
+            },
+            {
+              "kode_wilayah": "35.17.11.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jogoloyo"
+            },
+            {
+              "kode_wilayah": "35.17.11.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Palrejo"
+            },
+            {
+              "kode_wilayah": "35.17.11.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plemahan"
+            },
+            {
+              "kode_wilayah": "35.17.11.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brudu"
+            },
+            {
+              "kode_wilayah": "35.17.11.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Badas"
+            },
+            {
+              "kode_wilayah": "35.17.11.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Nglele"
+            },
+            {
+              "kode_wilayah": "35.17.11.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Trawasan"
+            },
+            {
+              "kode_wilayah": "35.17.11.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sebani"
+            },
+            {
+              "kode_wilayah": "35.17.11.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mlaran"
+            },
+            {
+              "kode_wilayah": "35.17.11.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Segodorejo"
+            },
+            {
+              "kode_wilayah": "35.17.11.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungpapar"
+            },
+            {
+              "kode_wilayah": "35.17.11.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumobito"
+            },
+            {
+              "kode_wilayah": "35.17.11.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Curahmalang"
+            },
+            {
+              "kode_wilayah": "35.17.11.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Budugsidorejo"
+            },
+            {
+              "kode_wilayah": "35.17.11.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kendalsari"
+            },
+            {
+              "kode_wilayah": "35.17.11.2017",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Talunkidul"
+            },
+            {
+              "kode_wilayah": "35.17.11.2018",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Madiopuro"
+            },
+            {
+              "kode_wilayah": "35.17.11.2019",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bakalan"
+            },
+            {
+              "kode_wilayah": "35.17.11.2020",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gedangan"
+            },
+            {
+              "kode_wilayah": "35.17.11.2021",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mentoro"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.12",
+          "nama_kecamatan": "Kesamben",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.12.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Betik"
+            },
+            {
+              "kode_wilayah": "35.17.12.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungmlati"
+            },
+            {
+              "kode_wilayah": "35.17.12.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Watudakon"
+            },
+            {
+              "kode_wilayah": "35.17.12.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Carangrejo"
+            },
+            {
+              "kode_wilayah": "35.17.12.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jombok"
+            },
+            {
+              "kode_wilayah": "35.17.12.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Blimbing"
+            },
+            {
+              "kode_wilayah": "35.17.12.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Wuluh"
+            },
+            {
+              "kode_wilayah": "35.17.12.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pojokrejo"
+            },
+            {
+              "kode_wilayah": "35.17.12.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kesamben"
+            },
+            {
+              "kode_wilayah": "35.17.12.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Podoroto"
+            },
+            {
+              "kode_wilayah": "35.17.12.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jombatan"
+            },
+            {
+              "kode_wilayah": "35.17.12.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pojokkulon"
+            },
+            {
+              "kode_wilayah": "35.17.12.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gumulan"
+            },
+            {
+              "kode_wilayah": "35.17.12.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatiduwur"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.13",
+          "nama_kecamatan": "Tembelang",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.13.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokrapak"
+            },
+            {
+              "kode_wilayah": "35.17.13.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pesantren"
+            },
+            {
+              "kode_wilayah": "35.17.13.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tampingmojo"
+            },
+            {
+              "kode_wilayah": "35.17.13.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kalikejambon"
+            },
+            {
+              "kode_wilayah": "35.17.13.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedunglosari"
+            },
+            {
+              "kode_wilayah": "35.17.13.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungotok"
+            },
+            {
+              "kode_wilayah": "35.17.13.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tembelang"
+            },
+            {
+              "kode_wilayah": "35.17.13.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sentul"
+            },
+            {
+              "kode_wilayah": "35.17.13.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gabusbanaran"
+            },
+            {
+              "kode_wilayah": "35.17.13.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulorejo"
+            },
+            {
+              "kode_wilayah": "35.17.13.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Rejosopinggir"
+            },
+            {
+              "kode_wilayah": "35.17.13.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatiwates"
+            },
+            {
+              "kode_wilayah": "35.17.13.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhdoko"
+            },
+            {
+              "kode_wilayah": "35.17.13.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pulogedang"
+            },
+            {
+              "kode_wilayah": "35.17.13.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bedahlawak"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.14",
+          "nama_kecamatan": "Ploso",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.14.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanggungkramat"
+            },
+            {
+              "kode_wilayah": "35.17.14.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Rejoagung"
+            },
+            {
+              "kode_wilayah": "35.17.14.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Losari"
+            },
+            {
+              "kode_wilayah": "35.17.14.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ploso"
+            },
+            {
+              "kode_wilayah": "35.17.14.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatigedong"
+            },
+            {
+              "kode_wilayah": "35.17.14.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Daditunggal"
+            },
+            {
+              "kode_wilayah": "35.17.14.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gedongombo"
+            },
+            {
+              "kode_wilayah": "35.17.14.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatibanjar"
+            },
+            {
+              "kode_wilayah": "35.17.14.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pagertanjung"
+            },
+            {
+              "kode_wilayah": "35.17.14.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pandanblole"
+            },
+            {
+              "kode_wilayah": "35.17.14.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungdowo"
+            },
+            {
+              "kode_wilayah": "35.17.14.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kebonagung"
+            },
+            {
+              "kode_wilayah": "35.17.14.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bawangan"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.15",
+          "nama_kecamatan": "Plandaan",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.15.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Klitih"
+            },
+            {
+              "kode_wilayah": "35.17.15.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plabuhan"
+            },
+            {
+              "kode_wilayah": "35.17.15.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kampungbaru"
+            },
+            {
+              "kode_wilayah": "35.17.15.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gebangbunder"
+            },
+            {
+              "kode_wilayah": "35.17.15.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jatimlerek"
+            },
+            {
+              "kode_wilayah": "35.17.15.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangmojo"
+            },
+            {
+              "kode_wilayah": "35.17.15.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Plandaan"
+            },
+            {
+              "kode_wilayah": "35.17.15.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bangsri"
+            },
+            {
+              "kode_wilayah": "35.17.15.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Purisemanding"
+            },
+            {
+              "kode_wilayah": "35.17.15.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tondowulan"
+            },
+            {
+              "kode_wilayah": "35.17.15.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Darurejo"
+            },
+            {
+              "kode_wilayah": "35.17.15.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberjo"
+            },
+            {
+              "kode_wilayah": "35.17.15.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jiporapah"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.16",
+          "nama_kecamatan": "Kabuh",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.16.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Marmoyo"
+            },
+            {
+              "kode_wilayah": "35.17.16.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tanjungwadung"
+            },
+            {
+              "kode_wilayah": "35.17.16.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mangunan"
+            },
+            {
+              "kode_wilayah": "35.17.16.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kabuh"
+            },
+            {
+              "kode_wilayah": "35.17.16.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungjati"
+            },
+            {
+              "kode_wilayah": "35.17.16.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjardowo"
+            },
+            {
+              "kode_wilayah": "35.17.16.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangpakis"
+            },
+            {
+              "kode_wilayah": "35.17.16.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberingin"
+            },
+            {
+              "kode_wilayah": "35.17.16.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbergondang"
+            },
+            {
+              "kode_wilayah": "35.17.16.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kauman"
+            },
+            {
+              "kode_wilayah": "35.17.16.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Munungkerep"
+            },
+            {
+              "kode_wilayah": "35.17.16.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Genenganjasem"
+            },
+            {
+              "kode_wilayah": "35.17.16.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Manduro"
+            },
+            {
+              "kode_wilayah": "35.17.16.2014",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukodadi"
+            },
+            {
+              "kode_wilayah": "35.17.16.2015",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pengampon"
+            },
+            {
+              "kode_wilayah": "35.17.16.2016",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberaji"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.17",
+          "nama_kecamatan": "Kudu",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.17.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidokaton"
+            },
+            {
+              "kode_wilayah": "35.17.17.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tapen"
+            },
+            {
+              "kode_wilayah": "35.17.17.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bakalanrayung"
+            },
+            {
+              "kode_wilayah": "35.17.17.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Randuwatang"
+            },
+            {
+              "kode_wilayah": "35.17.17.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberteguh"
+            },
+            {
+              "kode_wilayah": "35.17.17.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Menturus"
+            },
+            {
+              "kode_wilayah": "35.17.17.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kudubanjar"
+            },
+            {
+              "kode_wilayah": "35.17.17.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Made"
+            },
+            {
+              "kode_wilayah": "35.17.17.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kepuhrejo"
+            },
+            {
+              "kode_wilayah": "35.17.17.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bendungan"
+            },
+            {
+              "kode_wilayah": "35.17.17.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Katemas"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.18",
+          "nama_kecamatan": "Bandarkedungmulyo",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.18.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Bandarkedungmulyo"
+            },
+            {
+              "kode_wilayah": "35.17.18.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojokambang"
+            },
+            {
+              "kode_wilayah": "35.17.18.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Barongsawahan"
+            },
+            {
+              "kode_wilayah": "35.17.18.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kayen"
+            },
+            {
+              "kode_wilayah": "35.17.18.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gondangmanis"
+            },
+            {
+              "kode_wilayah": "35.17.18.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brodot"
+            },
+            {
+              "kode_wilayah": "35.17.18.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pucangsimo"
+            },
+            {
+              "kode_wilayah": "35.17.18.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Banjarsari"
+            },
+            {
+              "kode_wilayah": "35.17.18.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Brangkal"
+            },
+            {
+              "kode_wilayah": "35.17.18.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Karangdagangan"
+            },
+            {
+              "kode_wilayah": "35.17.18.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tinggar"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.19",
+          "nama_kecamatan": "Jogoroto",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.19.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jogoroto"
+            },
+            {
+              "kode_wilayah": "35.17.19.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Jarakkulon"
+            },
+            {
+              "kode_wilayah": "35.17.19.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Alang-alang Caruban"
+            },
+            {
+              "kode_wilayah": "35.17.19.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sukosari"
+            },
+            {
+              "kode_wilayah": "35.17.19.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sawiji"
+            },
+            {
+              "kode_wilayah": "35.17.19.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mayangan"
+            },
+            {
+              "kode_wilayah": "35.17.19.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbermulyo"
+            },
+            {
+              "kode_wilayah": "35.17.19.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngumpul"
+            },
+            {
+              "kode_wilayah": "35.17.19.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Tambar"
+            },
+            {
+              "kode_wilayah": "35.17.19.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Janti"
+            },
+            {
+              "kode_wilayah": "35.17.19.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sambirejo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.20",
+          "nama_kecamatan": "Megaluh",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.20.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Turipinggir"
+            },
+            {
+              "kode_wilayah": "35.17.20.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Gongseng"
+            },
+            {
+              "kode_wilayah": "35.17.20.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Megaluh"
+            },
+            {
+              "kode_wilayah": "35.17.20.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sudimoro"
+            },
+            {
+              "kode_wilayah": "35.17.20.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balongsari"
+            },
+            {
+              "kode_wilayah": "35.17.20.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbersari"
+            },
+            {
+              "kode_wilayah": "35.17.20.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngogri"
+            },
+            {
+              "kode_wilayah": "35.17.20.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sidomulyo"
+            },
+            {
+              "kode_wilayah": "35.17.20.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Balonggemek"
+            },
+            {
+              "kode_wilayah": "35.17.20.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Dukuharum"
+            },
+            {
+              "kode_wilayah": "35.17.20.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumberagung"
+            },
+            {
+              "kode_wilayah": "35.17.20.2012",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Pacarpeluk"
+            },
+            {
+              "kode_wilayah": "35.17.20.2013",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungrejo"
+            }
+          ]
+        },
+        {
+          "kode_kecamatan": "35.17.21",
+          "nama_kecamatan": "Ngusikan",
+          "desa_kelurahan": [
+            {
+              "kode_wilayah": "35.17.21.2001",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ketapangkuning"
+            },
+            {
+              "kode_wilayah": "35.17.21.2002",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Keboan"
+            },
+            {
+              "kode_wilayah": "35.17.21.2003",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kedungbogo"
+            },
+            {
+              "kode_wilayah": "35.17.21.2004",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngusikan"
+            },
+            {
+              "kode_wilayah": "35.17.21.2005",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Sumbernongko"
+            },
+            {
+              "kode_wilayah": "35.17.21.2006",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Cupak"
+            },
+            {
+              "kode_wilayah": "35.17.21.2007",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Manunggal"
+            },
+            {
+              "kode_wilayah": "35.17.21.2008",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Ngampel"
+            },
+            {
+              "kode_wilayah": "35.17.21.2009",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Mojodanu"
+            },
+            {
+              "kode_wilayah": "35.17.21.2010",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Kromong"
+            },
+            {
+              "kode_wilayah": "35.17.21.2011",
+              "jenis_wilayah": "Desa",
+              "nama_desakel": "Asemgede"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
