@@ -3243,6 +3243,53 @@
       "updated_at": "2026-12-22"
     },
     {
+      "code": "BKSW",
+      "name": "PT Bank QNB Indonesia Tbk",
+      "short_name": "Bank QNB Indonesia",
+      "aliases": [
+        "Bank QNB Indonesia"
+      ],
+      "exchange": "IDX",
+      "currency": "IDR",
+      "provider_symbols": {
+        "yahoo": "BKSW.JK"
+      },
+      "sector": {
+        "code": "IDXFINANCE",
+        "name": "Keuangan"
+      },
+      "sub_sector": "Bank",
+      "industry": "Bank",
+      "sub_industry": "Bank",
+      "listing_board": "Papan Pengembangan",
+      "listing_date": "2002-11-21",
+      "address": {
+        "street": "Revenue Tower, District 8, SCBD, Jl. Jenderal Sudirman Kav. 52-53",
+        "city": "Jakarta Selatan",
+        "province": "DKI Jakarta",
+        "postal_code": "12190",
+        "country": "ID"
+      },
+      "emails": [
+        "corporate.communication@qnb.co.id"
+      ],
+      "website": "https://www.qnb.co.id",
+      "catalog": [
+        "Bank",
+        "Papan Pengembangan",
+        "IDXSMC-COM",
+        "IDXFINANCE",
+        "HSC"
+      ],
+      "underwriter": [
+        "PT. Victoria Sekuritas",
+        "PT. Kapita Sekurindo"
+      ],
+      "status": "active",
+      "verified_at": "2027-01-02",
+      "updated_at": "2027-01-02"
+    },
+    {
       "code": "ITMG",
       "name": "PT Indo Tambangraya Megah Tbk",
       "short_name": "Indo Tambangraya Megah",
